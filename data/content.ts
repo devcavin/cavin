@@ -6,8 +6,8 @@
 
 export const personalInfo = {
   name: "Cavin Larry",
-  role: "Software Engineer, Network Technician & IT Professional",
-  tagline: "I build scalable backend systems and APIs, develop responsive frontends, and maintain robust IT infrastructure.",
+  role: "Network Technician | OSP Fibre & IP Networks",
+  tagline: "Field network technician with a software engineering background. I maintain fibre infrastructure, understand IP networks, and build tooling around the problems I encounter in the field.",
   email: "cavinlarry001@gmail.com",
   location: "Nairobi, Kenya",
   phone: "+254 798 941735",
@@ -27,44 +27,52 @@ export const personalInfo = {
 
 export const about = {
   paragraphs: [
-    "I'm a Software Engineer and IT professional who builds things end to end backend APIs in Kotlin and Java with Spring Boot, responsive frontends in React and Next.js, and the infrastructure that keeps it all running. I'm drawn to work that sits at the intersection of software and systems, where clean code and reliable networks have to coexist.",
-    "My hands-on experience spans both worlds. I've deployed fiber optic infrastructure across Meru County as a Network Technician first with WeConnect WiFi, now contracting with E-NetHub Connections, one of the region's larger ISPs covering a wide geographical footprint. On the software side I've built fintech backends, field monitoring platforms, merchant payment dashboards integrated against live banking APIs, and infrastructure automation tools.",
-    "Earlier I interned as an ICT Support Technician at Nairobi City Water & Sewerage Company, maintaining systems for 200+ employees across LAN/WAN configuration, user access management, hardware troubleshooting, and technical documentation which grounded my understanding of what enterprise IT actually looks like day to day.",
-    "I'm currently deepening my microservices knowledge with Kafka and distributed systems, expanding into DevOps with Docker and cloud platforms, and serving as a Postman Student Leader where I run API workshops and mentor developers across Kenya. When I'm not building something, I'm usually thinking about what to build next."
+    "I am a Network Technician based in Nairobi with active field experience deploying and maintaining aerial fibre infrastructure across live ISP environments in Kenya. My day-to-day work is physical and operational — cable laying, fusion splicing, OTDR testing, fault resolution, and keeping subscriber networks running across Meru County.",
+    "Before and alongside field work I built a background in software engineering. I have shipped backend systems in Kotlin and Java with Spring Boot, built React and TypeScript frontends, integrated live Kenyan payment APIs, and developed NetInsight — a network observability REST API born directly from problems I encountered as a field technician. That software background shapes how I think about networks: I understand what sits behind the monitoring dashboards and I approach fault isolation with an engineer's instinct for what the data means.",
+    "Earlier I interned as an ICT Support Technician at Nairobi City Water and Sewerage Company, maintaining enterprise LAN/WAN infrastructure for 200+ staff across VLAN configuration, DHCP/DNS, hardware troubleshooting, and technical documentation. That grounded my understanding of what enterprise IT looks like day to day.",
+    "I am currently deepening my understanding of distributed systems and network programming, working through the foundations of how large-scale infrastructure communicates, fails, and recovers. I also serve as a Postman Student Leader, running API workshops and mentoring developers across Kenya."
   ]
 };
 
 export const experiences = [
   {
-    period: "Feb 2026 —  July 2026",
+    period: "July 2026 — Aug 2026",
+    company: "Lindavi Engineering Limited",
+    companyUrl: "",
+    role: "Fiber Infrastructure Deployment Technician",
+    description: "Responsible for deploying enterprise fiber optic infrastructure, including fiber backbone installation, fusion splicing, fiber termination, installation of Fiber Access Terminals (FATs), Fiber Distribution Terminals(FDTs), Access Terminal Boxes (ATBs), splice closures, and optical distribution components. Performed optical testing, quality assurance, documentation, and commissioning to ensure infrastructure met project specifications prior to network activation.",
+    technologies: ["OSP Fibre", "Fusion Splicing", "Aerial Cable Laying", "Field Documentation"]
+  },
+  {
+    period: "Feb 2026 — July 2026",
     company: "E-NETHUB CONNECTIONS",
     companyUrl: "https://www.linkedin.com/company/e-nethubconnections",
     role: "Network Technician",
-    description: "Installing and splicing fiber optic cables for high-speed connectivity across Meru, Kenya. Configuring routers, switches, and network equipment while ensuring signal integrity and network uptime. Applying advanced troubleshooting techniques and network design standards to maintain reliable infrastructure.",
-    technologies: ["Fiber Optics", "Network Configuration", "Routers", "Switches", "Troubleshooting", "Network Design"]
+    description: "Deploying and maintaining aerial fibre infrastructure across a growing ISP network serving 750+ subscribers across 100+ access points in Meru County. Responsible for full installation delivery from cable laying and fusion splicing through to OTDR quality testing and customer handover. Identifying and resolving field faults, maintaining per-site splice records and route documentation, and coordinating on-site resolutions with minimal escalation.",
+    technologies: ["OSP Fibre", "Fusion Splicing", "OTDR", "Aerial Cable Laying", "Fault Resolution", "Field Documentation"]
   },
   {
     period: "Sep 2025 — Dec 2025",
     company: "WECONNECT WIFI",
     companyUrl: "",
     role: "Network Technician",
-    description: "Installing and splicing fiber optic cables for high-speed connectivity across Meru, Kenya. Configuring routers, switches, and network equipment while ensuring signal integrity and network uptime. Applying advanced troubleshooting techniques and network design standards to maintain reliable infrastructure.",
-    technologies: ["Fiber Optics", "Network Configuration", "Routers", "Switches", "Troubleshooting", "Network Design"]
+    description: "Where my OSP fibre career started. Learned the core discipline under real field conditions — aerial cable laying, fusion splicing, cable termination, and OTDR acceptance testing across live subscriber deployments in Meru County. By the end I could execute a full installation independently from pole to premises and sign off on signal quality before customer handover. Deployed fibre infrastructure across 15+ access points serving 500+ subscribers.",
+    technologies: ["OSP Fibre", "Fusion Splicing", "OTDR", "Aerial Cable Laying", "Cable Termination", "Signal Testing"]
   },
   {
     period: "May 2024 — Aug 2024",
     company: "Nairobi City Water & Sewerage Company",
     companyUrl: "https://nairobiwater.co.ke",
     role: "IT Support Technician",
-    description: "Provided comprehensive technical support for end-user systems and network devices. Configured and maintained core network infrastructure (routers, switches, LAN/WAN) ensuring consistent uptime. Assisted with server administration, performed security updates, and created documentation for IT processes and incident resolutions.",
-    technologies: ["Network Administration", "System Administration", "Windows Server", "Linux", "IT Asset Management", "Technical Support"]
+    description: "Provided first-line technical support to 200+ staff across a Microsoft 365 and Active Directory enterprise environment. Configured and maintained LAN/WAN infrastructure including VLAN segmentation and DHCP/DNS across multiple office locations. Resolved hardware and software faults, managed user accounts, assisted with Windows Server administration, and produced technical documentation and help desk SOPs.",
+    technologies: ["LAN/WAN", "Active Directory", "Microsoft 365", "VLAN", "DHCP/DNS", "Windows Server", "IT Support"]
   },
   {
     period: "Mar 2024 — Oct 2025",
     company: "Postman Student Program",
     companyUrl: "https://postman.com/student-program/",
     role: "Postman Student Leader",
-    description: "Promote API literacy among student developers through hands-on workshops and technical talks. Mentor peers on API design, testing, and documentation. Organize community events in partnership with Google Developer Groups and Microsoft Learn Student Ambassadors, fostering a collaborative environment focused on API best practices.",
+    description: "Designing and delivering technical workshops on API design, testing, and integration to student developers across Kenya. Built reusable training materials covering REST principles, authentication flows, and error handling. Mentoring peers on API development practices and organising community events in partnership with developer communities across the region.",
     technologies: ["API Development", "Postman", "Community Leadership", "Technical Workshops", "Mentorship"]
   }
 ];
@@ -75,7 +83,7 @@ export const education = [
     institution: "Meru University of Science & Technology",
     institutionUrl: "https://must.ac.ke",
     degree: "Bachelor's in Information Technology",
-    description: "Comprehensive IT program covering web & mobile application development, database systems, computer networks, software engineering, cloud computing, and cybersecurity. Gained strong foundation in both software development and infrastructure management.",
+    description: "Comprehensive IT program covering web and mobile application development, database systems, computer networks, software engineering, cloud computing, and cybersecurity. Gained a strong foundation in both software development and infrastructure management.",
     coursework: ["Web & Mobile Development", "Database Systems", "Computer Networks", "Software Engineering", "Cloud Computing", "Cybersecurity"]
   },
   {
@@ -83,7 +91,7 @@ export const education = [
     institution: "Teach2Give",
     institutionUrl: "https://teach2give.com",
     degree: "IT Customer Service Bootcamp",
-    description: "Completed professional training in customer communication, problem-solving, and team collaboration. Applied soft skills training to improve client interactions and service delivery in technical support environments.",
+    description: "Professional training in customer communication, problem-solving, and team collaboration. Applied soft skills to improve client interactions and service delivery in technical support environments.",
     coursework: ["Customer Communication", "Problem Solving", "Team Collaboration", "Service Delivery"]
   },
   {
@@ -91,7 +99,7 @@ export const education = [
     institution: "Power Learn Project Academy",
     institutionUrl: "https://powerlearnprojectafrica.org",
     degree: "Software Development Bootcamp",
-    description: "Intensive bootcamp focused on full-stack development fundamentals. Built practical skills in API integration, database design, and responsive UI/UX development through hands-on projects and real-world scenarios.",
+    description: "Intensive bootcamp focused on full-stack development fundamentals. Built practical skills in API integration, database design, and responsive frontend development through hands-on projects.",
     coursework: ["Full-Stack Development", "API Integration", "Database Design", "Responsive UI/UX"]
   }
 ];
@@ -171,7 +179,7 @@ export const projects = [
     featured: false
   },
   {
-    title: "Personal portfolio",
+    title: "Personal Portfolio",
     description: "Built a web application for my personal portfolio.",
     technologies: ["Next.js", "React", "TypeScript", "TailwindCSS"],
     links: {
@@ -184,8 +192,8 @@ export const projects = [
   },
   {
     title: "Pesacore",
-    description: "ACID-compliant financial transaction backend with double-entry ledger accounting for deposits, withdrawals, and P2P transfers. A deliberate no-rollback audit policy persists failed transactions to the audit trail for financial reconciliation and security review. Centralized exception handler produces consistent JSON error responses across a clean controller, service, and repository layer separation",
-    technologies: ["Kotlin", "Spring Boot", "", "PostgreSQL", "Docker"],
+    description: "ACID-compliant financial transaction backend with double-entry ledger accounting for deposits, withdrawals, and P2P transfers. A deliberate no-rollback audit policy persists failed transactions to the audit trail for financial reconciliation and security review. Centralized exception handler produces consistent JSON error responses across a clean controller, service, and repository layer separation.",
+    technologies: ["Kotlin", "Spring Boot", "PostgreSQL", "Docker"],
     links: {
       github: "https://github.com/devcavin/pesa-core",
       live: null,
@@ -208,7 +216,7 @@ export const projects = [
   },
   {
     title: "Kollect — Merchant Payment Dashboard",
-    description: "Backend service integrating two live financial APIs – Credit Bank CB Konnect (Balance Inquiry, Account Statement, STK Push) and M-Pesa Daraja for mobile payment processing. Implements real authentication flows, structured error handling across third-party responses, and sandbox environment testing. Directly relevant to financial services API integration within an insurance and financial services environment",
+    description: "Backend service integrating two live financial APIs – Credit Bank CB Konnect (Balance Inquiry, Account Statement, STK Push) and M-Pesa Daraja for mobile payment processing. Implements real authentication flows, structured error handling across third-party responses, and sandbox environment testing.",
     technologies: ["Kotlin", "Spring Boot", "REST Client", "CB Konnect API"],
     links: {
       github: "https://github.com/devcavin/kollect",
@@ -220,8 +228,8 @@ export const projects = [
   },
   {
     title: "NetInsight — Network Insights REST API",
-    description: "Containerized REST API exposing structured local and public network interface data across IPv4 and IPv6. Designed for incremental expansion into bandwidth monitoring, interface statistics, and device discovery built directly from real-world network troubleshooting experience in the field.",
-    technologies: ["Kotlin", "Spring Boot", "Docker", "REST API"],
+    description: "Containerized REST API exposing structured local and public network interface data across IPv4 and IPv6, bandwidth monitoring, interface statistics, and live streaming metrics via SSE. Built directly from real-world network troubleshooting experience in the field — designed around the data a technician actually needs when diagnosing a fault.",
+    technologies: ["Java", "Spring Boot", "Docker", "REST API", "SSE"],
     links: {
       github: "https://github.com/devcavin/netinsight",
       live: null,
@@ -232,7 +240,7 @@ export const projects = [
   },
   {
     title: "BackupTool — Infrastructure Backup Automation",
-    description: "Automated backup utility for network configuration files with AWS S3 integration, scheduled cron jobs, configurable retention policies, and comprehensive audit logging. Cuts manual backup time by 90% and ensures disaster recovery readiness for network infrastructure.",
+    description: "Automated backup utility with scheduled cron jobs, configurable retention policies, and comprehensive audit logging. Cuts manual backup time by 90% and ensures recovery readiness for infrastructure configuration files.",
     technologies: ["Java", "Bash", "AWS S3", "Cron", "Docker"],
     links: {
       github: "https://github.com/devcavin/backup-tool",
