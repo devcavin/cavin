@@ -1,0 +1,73 @@
+---
+import { navLinks, site } from '../data/site';
+---
+
+<header class="site-header container">
+  <a class="mark" href="/" aria-label={`${site.name}, home`}>
+    <svg width="32" height="32" viewBox="0 0 64 64" aria-hidden="true">
+      <rect width="64" height="64" rx="12"></rect>
+      <path d="M25.57 42.11Q23 42.11 21.11 40.99Q19.22 39.87 18.18 37.64Q17.14 35.42 17.14 32.14Q17.14 28.84 18.18 26.55Q19.22 24.27 21.11 23.08Q23 21.89 25.57 21.89Q28.18 21.89 29.93 23.01Q31.68 24.13 32.71 26.4L29.55 28.08Q29.13 26.76 28.18 25.97Q27.22 25.17 25.57 25.17Q23.5 25.17 22.28 26.57Q21.06 27.97 21.06 30.49V33.57Q21.06 36.06 22.28 37.45Q23.5 38.83 25.57 38.83Q27.22 38.83 28.26 37.94Q29.3 37.04 29.8 35.72L32.8 37.49Q31.76 39.67 29.97 40.89Q28.18 42.11 25.57 42.11ZM46.86 41.77H35.46V22.23H39.16V38.5H46.86Z"></path>
+    </svg>
+  </a>
+  <nav aria-label="Primary">
+    <ul>
+      {
+        navLinks.map((link) => (
+          <li>
+            <a href={link.href}>{link.label}</a>
+          </li>
+        ))
+      }
+    </ul>
+  </nav>
+</header>
+
+<style>
+  .site-header {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    padding-block: 16px;
+  }
+
+  .mark {
+    display: inline-flex;
+    padding: 6px;
+    margin-left: -6px;
+  }
+
+  .mark svg {
+    display: block;
+  }
+
+  .mark rect {
+    fill: var(--color-ink);
+  }
+
+  .mark path {
+    fill: var(--color-paper);
+  }
+
+  ul {
+    display: flex;
+    gap: 24px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  nav a {
+    display: inline-block;
+    padding-block: 12px;
+    font-family: var(--font-mono);
+    font-size: 0.8125rem;
+    color: var(--color-muted);
+    text-decoration: none;
+  }
+
+  nav a:hover {
+    color: var(--color-ink);
+  }
+</style>
