@@ -1,5 +1,5 @@
 ---
-import { socialLinks, type SocialIcon } from '../data/site';
+import { type SocialIcon, socialLinks } from '../data/site';
 
 const icons: Record<SocialIcon, string> = {
   github:
@@ -17,7 +17,8 @@ const icons: Record<SocialIcon, string> = {
     {
       socialLinks.map((link) => (
         <li>
-          <a href={link.href} aria-label={link.label} rel={link.icon === 'email' ? undefined : 'me'}>
+          <a href={link.href} rel={link.icon === 'email' ? undefined : 'me'}>
+            <span class="visually-hidden">{link.label}</span>
             <svg
               width="20"
               height="20"
