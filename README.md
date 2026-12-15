@@ -6,7 +6,7 @@ Built with [Astro](https://astro.build) as a static site: every page is plain HT
 
 ## Requirements
 
-- Node.js 22.23.4 or newer (see `.nvmrc`)
+- Node.js 24 (see `.nvmrc`)
 
 ## Commands
 
