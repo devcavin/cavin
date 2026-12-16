@@ -1,0 +1,9 @@
+# A post appears on the site only once it has a url (published on Medium).
+- id: fibre-installation-lessons
+  title: "Fibre installation: lessons from the field"
+
+- id: spring-boot-jwt-auth
+  title: Authentication with Spring Boot and JWT
+
+- id: api-design-practices
+  title: API design practices I keep coming back to

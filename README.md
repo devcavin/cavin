@@ -20,6 +20,18 @@ Built with [Astro](https://astro.build) as a static site: every page is plain HT
 | `npm run build`   | Type-check, then build the site into `dist/`   |
 | `npm run preview` | Serve the built `dist/` locally                |
 
+## Content
+
+Site content lives in `src/content/` and is checked against the schemas in `src/content.config.ts` on every build. A missing field, a wrong status or a malformed date fails the build with a message naming the file.
+
+| What | Where | Notes |
+| --- | --- | --- |
+| Projects | `src/content/projects/*.md` | One file per project. `featured: true` puts it under Selected work; `order` sets its position and must be unique. `caseStudy: true` publishes the Markdown body as a case study page. |
+| Experience | `src/content/experience.yaml` | Dates as `YYYY-MM`; leave out `end` for an ongoing role. Education is listed after work. |
+| Writing | `src/content/writing.yaml` | A post appears only once it has a `url`. |
+
+Pages read content through the helpers in `src/lib/content.ts`, never with `getCollection` directly, so sorting and filtering rules live in one place.
+
 ## Fonts and icons
 
 - IBM Plex Sans and IBM Plex Mono (SIL Open Font License) are self-hosted. They come from the `@fontsource` packages and are copied into the build by Astro's font API (`fonts` in `astro.config.mjs`), so builds need no network access.

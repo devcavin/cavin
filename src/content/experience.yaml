@@ -1,0 +1,33 @@
+# Newest first on the site; order here does not matter.
+- id: field-network-technician
+  kind: work
+  role: Field Network Technician
+  organisation: ISP & fibre contracts
+  start: 2025-09
+  end: 2026-11
+  summary: >-
+    Four contracts installing and maintaining aerial fibre: splicing, OTDR testing,
+    documentation and on-call fault response on networks of up to 750+ subscribers.
+
+- id: postman-student-leader
+  kind: community
+  role: Student Leader
+  organisation: Postman Student Program
+  start: 2024-03
+  end: 2025-10
+  summary: Ran workshops on API design, testing and authentication for student developers across Kenya.
+
+- id: ncwsc-ict-intern
+  kind: work
+  role: ICT Support Intern
+  organisation: Nairobi City Water & Sewerage Co.
+  start: 2024-05
+  end: 2024-08
+  summary: First-line support for 200+ staff; monitored branch connectivity in PRTG and documented outages.
+
+- id: must-bsc-it
+  kind: education
+  role: BSc Information Technology
+  organisation: Meru University of Science & Technology
+  start: 2021-09
+  end: 2025-10
