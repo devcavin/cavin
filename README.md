@@ -26,7 +26,7 @@ Site content lives in `src/content/` and is checked against the schemas in `src/
 
 | What | Where | Notes |
 | --- | --- | --- |
-| Projects | `src/content/projects/*.md` | One file per project. `featured: true` puts it under Selected work; `order` sets its position and must be unique. `caseStudy: true` publishes the Markdown body as a case study page. |
+| Projects | `src/content/projects/*.md` | One file per project. `featured: true` puts it under Selected work; `order` sets its position and must be unique. `caseStudy: true` publishes the Markdown body at `/projects/<file name>`. Every project is listed at `/projects`. |
 | Experience | `src/content/experience.yaml` | Dates as `YYYY-MM`; leave out `end` for an ongoing role. Education is listed after work. |
 | Writing | `src/content/writing.yaml` | A post appears only once it has a `url`. |
 
