@@ -1,0 +1,70 @@
+---
+import { type Experience, formatYears } from '../../lib/content';
+
+type Props = {
+  entries: Experience[];
+};
+
+const { entries } = Astro.props;
+---
+
+<ol>
+  {
+    entries.map(({ data }) => (
+      <li>
+        <span class="years">{formatYears(data.start, data.end)}</span>
+        <div class="body">
+          <p class="role">
+            {data.role} <span class="organisation">· {data.organisation}</span>
+          </p>
+          {data.summary && <p class="summary">{data.summary}</p>}
+        </div>
+      </li>
+    ))
+  }
+</ol>
+
+<style>
+  ol {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    border-bottom: 1px solid var(--color-rule);
+  }
+
+  li {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 4px 32px;
+    padding-block: 22px;
+    border-top: 1px solid var(--color-rule);
+  }
+
+  .years {
+    flex: 0 0 112px;
+    padding-top: 2px;
+    font-family: var(--font-mono);
+    font-size: var(--text-meta);
+    color: var(--color-muted);
+  }
+
+  .body {
+    flex: 1 1 440px;
+    min-width: 0;
+  }
+
+  .role {
+    font-weight: var(--weight-semibold);
+  }
+
+  .organisation {
+    font-weight: var(--weight-regular);
+    color: var(--color-muted);
+  }
+
+  .summary {
+    margin-top: 6px;
+    font-size: var(--text-small);
+    color: var(--color-muted);
+  }
+</style>

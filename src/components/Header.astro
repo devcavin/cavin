@@ -1,6 +1,11 @@
 ---
 import { navLinks, site } from '../data/site';
+import { getPublishedWriting } from '../lib/content';
 import Mark from './Mark.astro';
+
+// The Writing section only renders once a post is published, so hide its link until then.
+const hasWriting = (await getPublishedWriting()).length > 0;
+const links = navLinks.filter((link) => link.section !== 'writing' || hasWriting);
 ---
 
 <header class="site-header container">
@@ -11,7 +16,7 @@ import Mark from './Mark.astro';
   <nav aria-label="Primary">
     <ul>
       {
-        navLinks.map((link) => (
+        links.map((link) => (
           <li>
             <a href={link.href}>{link.label}</a>
           </li>

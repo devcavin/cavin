@@ -1,8 +1,51 @@
 ---
+import ExperienceList from '../components/home/ExperienceList.astro';
+import Hero from '../components/home/Hero.astro';
+import ProjectRow from '../components/home/ProjectRow.astro';
+import SectionHeading from '../components/home/SectionHeading.astro';
+import Traces from '../components/home/Traces.astro';
+import WritingList from '../components/home/WritingList.astro';
 import BaseLayout from '../layouts/BaseLayout.astro';
+import { getExperience, getFeaturedProjects, getPublishedWriting } from '../lib/content';
+
+const projects = await getFeaturedProjects();
+const experience = await getExperience();
+const writing = await getPublishedWriting();
 ---
 
 <BaseLayout>
-  <h1>Cavin Larry</h1>
-  <p>Software Engineer</p>
+  <Hero />
+  <Traces />
+
+  <section id="work" class="section" aria-labelledby="work-heading">
+    <SectionHeading id="work-heading" number="01" title="Selected work" />
+    <div class="projects">
+      {projects.map((project) => <ProjectRow project={project} />)}
+    </div>
+  </section>
+
+  <section id="experience" class="section" aria-labelledby="experience-heading">
+    <SectionHeading id="experience-heading" number="02" title="Experience" />
+    <ExperienceList entries={experience} />
+  </section>
+
+  {
+    writing.length > 0 && (
+      <section id="writing" class="section" aria-labelledby="writing-heading">
+        <SectionHeading id="writing-heading" number="03" title="Writing" />
+        <WritingList posts={writing} />
+      </section>
+    )
+  }
 </BaseLayout>
+
+<style>
+  .section {
+    padding-top: 80px;
+    scroll-margin-top: 16px;
+  }
+
+  .projects {
+    border-bottom: 1px solid var(--color-rule);
+  }
+</style>
