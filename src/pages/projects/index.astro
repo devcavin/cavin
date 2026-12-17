@@ -1,0 +1,39 @@
+---
+import ProjectListItem from '../../components/projects/ProjectListItem.astro';
+import { site } from '../../data/site';
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { getAllProjects } from '../../lib/content';
+
+const projects = await getAllProjects();
+---
+
+<BaseLayout
+  title={`All projects - ${site.name}`}
+  description={`Every project built by ${site.name}, with code links and case studies.`}
+>
+  <section class="page" aria-labelledby="projects-heading">
+    <h1 id="projects-heading">All projects</h1>
+    <p class="intro">Everything I’ve built, with the strongest first.</p>
+    <ul>
+      {projects.map((project) => <ProjectListItem project={project} />)}
+    </ul>
+  </section>
+</BaseLayout>
+
+<style>
+  .page {
+    padding-top: 64px;
+  }
+
+  .intro {
+    margin-top: 16px;
+    color: var(--color-muted);
+  }
+
+  ul {
+    margin: 40px 0 0;
+    padding: 0;
+    list-style: none;
+    border-bottom: 1px solid var(--color-rule);
+  }
+</style>

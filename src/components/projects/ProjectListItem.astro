@@ -1,0 +1,99 @@
+---
+import { type Project, statusLabel } from '../../lib/content';
+
+type Props = {
+  project: Project;
+};
+
+const { project } = Astro.props;
+const { title, summary, stack, status, links, caseStudy } = project.data;
+const label = statusLabel[status];
+const caseStudyHref = caseStudy ? `/projects/${project.id}` : undefined;
+---
+
+<li>
+  <div class="main">
+    <p class="title">
+      {caseStudyHref ? <a href={caseStudyHref}>{title}</a> : title}
+      {label && <span class="status">{label}</span>}
+    </p>
+    <p class="summary">{summary}</p>
+  </div>
+  <div class="meta">
+    <span>{stack.join(' · ')}</span>
+    <span class="links">
+      <a href={links.code}>code</a>
+      {links.live && <a href={links.live}>live ↗</a>}
+      {caseStudyHref && <a href={caseStudyHref}>case study →</a>}
+    </span>
+  </div>
+</li>
+
+<style>
+  li {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 4px 24px;
+    padding-block: 18px;
+    border-top: 1px solid var(--color-rule);
+  }
+
+  .main {
+    flex: 1 1 420px;
+    min-width: 0;
+  }
+
+  .links a {
+    color: var(--color-ink);
+    text-decoration-color: var(--color-muted);
+    text-underline-offset: 3px;
+  }
+
+  .title {
+    font-weight: var(--weight-semibold);
+  }
+
+  .title a {
+    color: inherit;
+    text-decoration: none;
+  }
+
+  .status {
+    margin-left: 10px;
+    font-family: var(--font-mono);
+    font-size: var(--text-label);
+    font-weight: var(--weight-regular);
+    color: var(--color-accent);
+  }
+
+  .summary {
+    margin-top: 2px;
+    font-size: var(--text-small);
+    color: var(--color-muted);
+  }
+
+  .meta {
+    display: flex;
+    flex: 0 1 240px;
+    flex-direction: column;
+    gap: 2px;
+    font-family: var(--font-mono);
+    font-size: var(--text-label);
+    color: var(--color-muted);
+  }
+
+  .links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 4px 14px;
+  }
+
+  .links a:hover {
+    text-decoration-color: currentColor;
+  }
+
+  .title a:hover {
+    text-decoration: underline;
+    text-underline-offset: 4px;
+  }
+</style>
