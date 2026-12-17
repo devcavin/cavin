@@ -1,0 +1,56 @@
+---
+import type { Post } from '../../lib/content';
+
+type Props = {
+  posts: Post[];
+};
+
+const { posts } = Astro.props;
+---
+
+<ul>
+  {
+    posts.map(({ data }) => (
+      <li>
+        <a href={data.url}>
+          <span>{data.title}</span>
+          <span class="where">Medium ↗</span>
+        </a>
+      </li>
+    ))
+  }
+</ul>
+
+<style>
+  ul {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    border-bottom: 1px solid var(--color-rule);
+  }
+
+  li {
+    border-top: 1px solid var(--color-rule);
+  }
+
+  a {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 4px 24px;
+    padding-block: 16px;
+    color: var(--color-ink);
+    text-decoration: none;
+  }
+
+  a:hover span:first-child {
+    text-decoration: underline;
+    text-underline-offset: 4px;
+  }
+
+  .where {
+    font-family: var(--font-mono);
+    font-size: var(--text-meta);
+    color: var(--color-muted);
+  }
+</style>
