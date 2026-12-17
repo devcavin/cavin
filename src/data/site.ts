@@ -2,6 +2,7 @@ export const site = {
   name: 'Cavin Larry',
   role: 'Software Engineer',
   url: 'https://devcavin.vercel.app',
+  xHandle: '@devcavin',
   description:
     'Software engineer building APIs and services in Go and Kotlin. Previously kept fibre networks running in the field.',
   intro:

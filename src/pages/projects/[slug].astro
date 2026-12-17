@@ -23,7 +23,7 @@ const { title, summary, stack, links } = project.data;
 const { Content } = await render(project);
 ---
 
-<BaseLayout title={`${title} - ${site.name}`} description={summary}>
+<BaseLayout title={`${title} - ${site.name}`} description={summary} type="article">
   <article class="page" aria-labelledby="case-study-title">
     <a class="back" href="/projects">← all projects</a>
     <p class="eyebrow">Case study</p>
