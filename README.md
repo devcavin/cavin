@@ -32,9 +32,14 @@ Site content lives in `src/content/` and is checked against the schemas in `src/
 
 Pages read content through the helpers in `src/lib/content.ts`, never with `getCollection` directly, so sorting and filtering rules live in one place.
 
+## SEO
+
+Every page gets a canonical URL, Open Graph and X card tags from `src/components/Seo.astro`. The build also produces `sitemap-index.xml` (via `@astrojs/sitemap`), `robots.txt` and a `404.html` that Vercel serves for unknown paths.
+
 ## Fonts and icons
 
 - IBM Plex Sans and IBM Plex Mono (SIL Open Font License) are self-hosted. They come from the `@fontsource` packages and are copied into the build by Astro's font API (`fonts` in `astro.config.mjs`), so builds need no network access.
+- `public/og.png` (1200 × 630) is the link preview image used by Open Graph and X cards. Its source is `design/og.svg`, with text drawn as outlines; regenerate the PNG if it changes.
 - `public/favicon.svg` is the source of the CL mark (it adapts to dark mode). `favicon.ico` (16 and 32 px) and `apple-touch-icon.png` (180 px) are rendered from it; regenerate them if the mark changes.
 
 ## Continuous integration

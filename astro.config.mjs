@@ -1,4 +1,5 @@
 // @ts-check
+import sitemap from '@astrojs/sitemap';
 import { defineConfig, fontProviders } from 'astro/config';
 
 const fonts = fontProviders.npm({ remote: false });
@@ -6,6 +7,7 @@ const fonts = fontProviders.npm({ remote: false });
 export default defineConfig({
   site: 'https://devcavin.vercel.app',
   trailingSlash: 'never',
+  integrations: [sitemap()],
   build: {
     format: 'file',
   },

@@ -5,15 +5,25 @@ import ProjectRow from '../components/home/ProjectRow.astro';
 import SectionHeading from '../components/home/SectionHeading.astro';
 import Traces from '../components/home/Traces.astro';
 import WritingList from '../components/home/WritingList.astro';
+import { site, socialLinks } from '../data/site';
 import BaseLayout from '../layouts/BaseLayout.astro';
 import { getExperience, getFeaturedProjects, getPublishedWriting } from '../lib/content';
 
 const projects = await getFeaturedProjects();
 const experience = await getExperience();
 const writing = await getPublishedWriting();
+
+const person = {
+  '@context': 'https://schema.org',
+  '@type': 'Person',
+  name: site.name,
+  jobTitle: site.role,
+  url: site.url,
+  sameAs: socialLinks.filter((link) => link.icon !== 'email').map((link) => link.href),
+};
 ---
 
-<BaseLayout>
+<BaseLayout structuredData={person}>
   <Hero />
   <Traces />
 
