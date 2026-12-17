@@ -4,10 +4,10 @@ export const site = {
   url: 'https://devcavin.vercel.app',
   xHandle: '@devcavin',
   description:
-    'Software engineer building APIs and services in Go and Kotlin. Previously kept fibre networks running in the field.',
+    'Software engineer working mostly in Kotlin, Java and TypeScript on the backend. Previously worked on fibre deployments and ISP operations.',
   intro:
-    'I like systems that are boring to operate. I build APIs and services in Go and Kotlin; before that I kept fibre networks running in the field, which is where I learned what happens when systems aren’t boring.',
-  languages: ['Go', 'Kotlin', 'Java', 'TypeScript'],
+    'I build software, explore systems, and spend an unreasonable amount of time thinking about how things work. I work mostly in Kotlin, Java and TypeScript on the backend, with Go slowly finding its way into the picture. Before writing application code, I worked on fibre deployments and ISP operations, which left me with a real appreciation for the infrastructure everything else runs on.',
+  languages: ['Kotlin', 'Java', 'TypeScript', 'Go'],
   stack: ['Spring Boot', 'Ktor', 'PostgreSQL', 'Docker', 'React'],
 } as const;
 
